@@ -1,0 +1,7 @@
+{
+  "name": "LuminaBlog - Professional Full-Stack Blog Platform",
+  "description": "A high-performance, feature-rich blogging platform with JWT authentication, rich text editing, search, and social engagement features.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
